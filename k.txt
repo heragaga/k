@@ -1,0 +1,1 @@
+ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIPmy0zpWXr4CT+Lb8lqY4uXnwh51t5xgcP+0MWwwBypL pandak@PandaKdeMini.lan
